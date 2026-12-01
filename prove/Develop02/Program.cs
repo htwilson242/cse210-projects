@@ -23,7 +23,7 @@ class Program
 
             if (choice == "1")
             {
-                string _prompt = prompt.GetRandomPrompt();
+                string _prompt = GetRandomPrompt();
 
                 Console.WriteLine(prompt);
                 Console.Write("> ");
