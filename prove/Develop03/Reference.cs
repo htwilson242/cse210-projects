@@ -1,3 +1,4 @@
+
 public class Reference
 {
     private string _book;
@@ -12,7 +13,9 @@ public class Reference
         _verse = verse;
         _endVerse = verse;
     }
-    public Reference(string book, int chapter, int startVerse, int endVerse)
+
+    public Reference(string book, int chapter,
+                     int startVerse, int endVerse)
     {
         _book = book;
         _chapter = chapter;
