@@ -19,4 +19,16 @@ public class Reference
         _verse = startVerse;
         _endVerse = endVerse;
     }
+
+    public string GetDisplayText()
+    {
+        if (_verse == _endVerse)
+        {
+            return $"{_book} {_chapter}:{_verse}";
+        }
+        else
+        {
+            return $"{_book} {_chapter}:{_verse}-{_endVerse}";
+        }
+    }
 }
