@@ -39,4 +39,16 @@ public class Scripture
 
         return displayText.TrimEnd();
     }
+    public bool IsCompletelyHidden()
+    {
+        foreach (Word word in _words)
+        {
+            if (!word.IsHidden())
+            {
+                return false;
+            }
+        }
+
+        return true;
+    }
 }
