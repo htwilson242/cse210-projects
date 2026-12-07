@@ -17,4 +17,15 @@ public class Scripture
             _words.Add(new Word(word));
         }
     }
+    public void HideRandomWords(int numberToHide)
+    {
+        Random random = new Random();
+
+        for (int i = 0; i < numberToHide; i++)
+        {
+            int index = random.Next(_words.Count);
+
+            _words[index].Hide();
+        }
+    }
 }
