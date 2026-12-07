@@ -1,3 +1,4 @@
+
 using System;
 using System.Collections.Generic;
 
@@ -17,6 +18,7 @@ public class Scripture
             _words.Add(new Word(word));
         }
     }
+
     public void HideRandomWords(int numberToHide)
     {
         Random random = new Random();
@@ -28,6 +30,7 @@ public class Scripture
             _words[index].Hide();
         }
     }
+
     public string GetDisplayText()
     {
         string displayText = _reference.GetDisplayText() + " ";
@@ -39,6 +42,7 @@ public class Scripture
 
         return displayText.TrimEnd();
     }
+
     public bool IsCompletelyHidden()
     {
         foreach (Word word in _words)
