@@ -14,8 +14,7 @@ public class Reference
         _endVerse = verse;
     }
 
-    public Reference(string book, int chapter,
-                     int startVerse, int endVerse)
+    public Reference(string book, int chapter, int startVerse, int endVerse)
     {
         _book = book;
         _chapter = chapter;
